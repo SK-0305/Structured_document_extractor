@@ -1,0 +1,18 @@
+# Core API & LLM Extraction
+fastapi==0.168.3
+uvicorn==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+google-genai==3.12.0
+python-dotenv==1.2.4
+
+# Synthetic Test Set Generation (seed_testset.py)
+pillow==13.0.0
+reportlab==5.1.3
+
+# Offline Testing (tests/test_core.py)
+pytest==9.2.0
+httpx==0.29.0
+
+#pip install -r requirements.txt
+#(Note: You must include the -r flag—without it, pip will look for a single package literally named "requirements.txt" and fail.
